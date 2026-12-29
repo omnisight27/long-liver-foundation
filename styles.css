@@ -239,3 +239,4 @@ body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
 .lede,.vision{letter-spacing:.01em}
 .panel h2{letter-spacing:-.01em}
 a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+@media(max-width:640px){.eyebrow{letter-spacing:.14em;line-height:1.7}.hero{padding-top:3.6rem}}
